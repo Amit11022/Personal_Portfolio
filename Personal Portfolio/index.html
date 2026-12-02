@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amit Vasava — Full-Stack Developer</title>
+  <meta name="description" content="Personal portfolio of Amit Vasava, a Full-Stack Developer based in Anand, Gujarat, India." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Primary Navigation">
+      <a href="#top" class="brand" id="nav-brand">
+        <span class="brand-mark" id="nav-monogram">AV</span>
+        <span class="brand-name" id="nav-name">Amit Vasava</span>
+      </a>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Toggle color theme"
+          title="Toggle color theme"
+        >
+          <span class="theme-icon" aria-hidden="true">◐</span>
+        </button>
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobile-menu-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <span>☰</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero container reveal">
+      <div class="hero-content">
+        <div class="status-pill">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="hero-availability">Open to internship &amp; full-time roles</span>
+        </div>
+
+        <h1 class="hero-title">
+          Hi, I'm <span class="accent-text" id="hero-name">Amit Vasava</span>.<br />
+          <span class="hero-role" id="hero-role">Full-Stack Developer</span>
+        </h1>
+
+        <p class="hero-tagline" id="hero-tagline">
+          I build responsive, full-stack web applications using React.js, Node.js, Express, and MongoDB.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+          <a href="#" class="btn btn-ghost" id="resume-link" target="_blank" rel="noopener noreferrer">
+            Resume ↗
+          </a>
+        </div>
+      </div>
+
+      <aside class="hero-card" aria-label="Profile Summary">
+        <div class="avatar-frame" id="avatar-frame">
+          <span class="avatar-monogram" id="hero-monogram">AV</span>
+        </div>
+        <div class="hero-meta" id="hero-highlights"></div>
+      </aside>
+    </section>
+
+    <!-- About Section -->
+    <section class="section container reveal" id="about">
+      <div class="section-header">
+        <span class="section-eyebrow">01 / About</span>
+        <h2 class="section-title">Background &amp; Focus</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-copy" id="about-copy"></div>
+        <div class="about-card">
+          <p class="mono-label">Quick Snapshot</p>
+          <ul class="snapshot-list" id="about-snapshot"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section container reveal" id="skills">
+      <div class="section-header">
+        <span class="section-eyebrow">02 / Capabilities</span>
+        <h2 class="section-title">Skills &amp; Tech Stack</h2>
+      </div>
+      <div class="skills-grid" id="skills-grid"></div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section container reveal" id="projects">
+      <div class="section-header section-header-row">
+        <div>
+          <span class="section-eyebrow">03 / Selected Work</span>
+          <h2 class="section-title">Featured Projects</h2>
+        </div>
+        <div class="filter-bar" id="project-filters" role="tablist" aria-label="Filter projects by category"></div>
+      </div>
+      <div class="projects-grid" id="projects-grid"></div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section container reveal" id="experience">
+      <div class="section-header">
+        <span class="section-eyebrow">04 / Journey</span>
+        <h2 class="section-title">Experience &amp; Education</h2>
+      </div>
+      <div class="timeline" id="experience-timeline"></div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section container reveal" id="contact">
+      <div class="contact-panel">
+        <div class="contact-info">
+          <span class="section-eyebrow">05 / Contact</span>
+          <h2 class="section-title" id="contact-heading">Let's build something together.</h2>
+          <p class="contact-subtext" id="contact-subtext">
+            Have a project in mind, a role to discuss, or just want to connect? My inbox is always open.
+          </p>
+
+          <div class="email-box">
+            <span class="mono-label" id="contact-email-display">hello@example.com</span>
+            <button type="button" class="btn btn-secondary btn-sm" id="copy-email-btn">
+              Copy Email
+            </button>
+          </div>
+
+          <div class="social-row" id="social-links"></div>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+          <div class="form-group">
+            <label for="sender-name">Name</label>
+            <input type="text" id="sender-name" name="name" placeholder="Jane Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="sender-email">Email</label>
+            <input type="email" id="sender-email" name="email" placeholder="jane@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="sender-message">Message</label>
+            <textarea id="sender-message" name="message" rows="4" placeholder="Tell me about your project or idea..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p id="footer-copy">© <span id="footer-year"></span> Amit Vasava. Crafted with care.</p>
+    <a href="#top" class="back-to-top">Back to top ↑</a>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
